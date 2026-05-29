@@ -1,0 +1,13 @@
+Lokeshwar Sura
+Data Scientist | AI Engineer
+
+Transforming complex data into intelligent decisions through machine learning, predictive analytics, business intelligence, computer vision, and production-grade software.
+
+Experience highlights:
+- AI-powered interview intelligence systems
+- Enterprise BI pipelines and forecasting platforms
+- Formula 1 telemetry and predictive analytics systems
+- End-to-end data science and full-stack product delivery
+
+Skills:
+Python, Machine Learning, Scikit-Learn, TensorFlow, FastAPI, React, OpenCV, Pandas, NumPy, NLP, Computer Vision
